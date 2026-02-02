@@ -1,0 +1,149 @@
+# ==============================
+# Python Project .gitignore
+# ==============================
+
+# ---- Virtual Environments ----
+venv/
+.venv/
+env/
+ENV/
+*.venv/
+
+# ---- Environment / Secrets ----
+.env
+.env.*
+*.env
+
+# ---- Python Cache ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- Build / Distribution ----
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ---- Logs ----
+*.log
+logs/
+log/
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.iml
+
+# ---- Jupyter / Notebook ----
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ---- Testing ----
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ---- MyPy / Ruff / Lint ----
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.cache/
+
+# ---- JSON Files (ignore all json) ----
+*.json
+
+# ---- Pickle / Model Files ----
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.h5
+*.hdf5
+
+# ---- Vector DB / FAISS / Embeddings ----
+*.faiss
+*.index
+*.ivf
+*.hnsw
+*.bin
+*.vec
+*.npy
+*.npz
+
+# Common vector folders
+faiss_index/
+faiss/
+vectorstore/
+vector_store/
+vectors/
+embeddings/
+chroma_db/
+chromadb/
+db/
+storage/
+
+# ---- Data Files (optional but common) ----
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.xls
+
+# ---- Media / Large Files ----
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# ---- PDFs / Docs (optional) ----
+*.pdf
+*.docx
+*.pptx
+
+# ---- Temporary / Backup ----
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# ---- Local Config Files ----
+config.yaml
+config.yml
+settings.yaml
+settings.yml
+
+# ---- Output / Results ----
+outputs/
+output/
+results/
+runs/
+checkpoints/
+
+# ---- FastAPI / Uvicorn ----
+*.pid
+
+# ---- Node (if frontend exists) ----
+node_modules/
+package-lock.json
+yarn.lock
+
+# ---- Git ----
+*.orig
